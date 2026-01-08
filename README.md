@@ -5,7 +5,7 @@ Control a NeoPixel LED ring via serial commands on an RP2040 board.
 ## Hardware
 - RP2040 board (e.g., Seeed Studio XIAO RP2040, Raspberry Pi Pico)
 - NeoPixel ring (12/16/24 LEDs)
-- Connect ring DIN to GPIO 8 (configurable)
+- Connect ring DIN to GPIO 7 (Board pin D5, configurable) -> Attention: GPIO != Board PIN -> see circuit diagram
 
 ## Arduino Setup
 1. Configure `LED_PIN` and `LED_COUNT` in the .ino file

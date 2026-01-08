@@ -1,8 +1,8 @@
 #include <Adafruit_NeoPixel.h>
 
 // ----------- USER SETTINGS -----------
-#define LED_PIN      8        // Change to the pin your ring's DIN is connected to
-#define LED_COUNT    16       // Change to your ring's LED count (12/16/24/etc.)
+#define LED_PIN      7        // Change to the pin your ring's DIN is connected to
+#define LED_COUNT    24       // Change to your ring's LED count (12/16/24/etc.)
 #define BRIGHTNESS   255      // 0..255 (default at boot)
 // ------------------------------------
 
